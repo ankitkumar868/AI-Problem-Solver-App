@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AIProblemSolving</string>
+    <string name="coding_assistant_title">💻 Coding Assistant</string>
+    <string name="coding_assistant_subtitle">Write code, solve problems and learn programming step by step.</string>
+    <string name="programming_language">PROGRAMMING LANGUAGE</string>
+    <string name="coding_question">Your Coding Question</string>
+    <string name="coding_question_hint">Describe your programming problem below</string>
+    <string name="coding_question_placeholder">e.g. Explain a for loop with an example...</string>
+    <string name="solve_coding_question">Solve Coding Question ✨</string>
+    <string name="ai_solution">✨ AI Solution</string>
+    <string name="coding_result_placeholder">Your AI coding solution will appear here...</string>
+
+    <string name="image_solver_title">🖼️ Image Solver</string>
+    <string name="image_solver_subtitle">Upload an image and let AI help you understand and solve the question.</string>
+    <string name="upload_question_image">Upload Your Question</string>
+    <string name="upload_image_description">Choose a clear image containing your question.</string>
+    <string name="choose_image_gallery">Choose Image from Gallery</string>
+    <string name="image_preview">Image Preview</string>
+    <string name="selected_question_image">Selected question image</string>
+    <string name="solve_image_question">Solve Image Question ✨</string>
+    <string name="image_ai_solution">✨ AI Solution</string>
+    <string name="image_result_placeholder">Your AI solution will appear here...</string>
+
+</resources>

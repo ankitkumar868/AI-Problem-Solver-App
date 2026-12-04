@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FC"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="28dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/coding_assistant_title"
+                android:textColor="#25234A"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:fontFamily="sans"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="9dp"
+                android:text="Write code, solve problems and learn programming step by step."
+                android:textColor="#77788F"
+                android:textSize="14sp"
+                android:lineSpacingExtra="3dp"/>
+
+        </LinearLayout>
+
+        <!-- Programming Language -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="1dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeColor="#E8E6F3"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <Spinner
+                    android:id="@+id/spinnerLanguage"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#6750E8"
+                    android:padding="6dp"
+                    android:spinnerMode="dropdown"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Question Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="Your Coding Question"
+            android:textColor="#25234A"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Describe your programming problem below"
+            android:textColor="#89899F"
+            android:textSize="13sp"/>
+
+        <!-- Question Input -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:layout_marginTop="13dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeColor="#E6E4F0"
+            app:strokeWidth="1dp">
+
+            <EditText
+                android:id="@+id/etCodingQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:gravity="top|start"
+                android:hint="e.g. Explain a for loop with an example..."
+                android:textColorHint="#A2A0B3"                android:textColor="#25234A"
+                android:textSize="15sp"
+                android:padding="17dp"
+                android:inputType="textMultiLine|textCapSentences"
+                android:fontFamily="sans"
+                android:scrollbars="vertical"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Solve Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSolveCoding"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="Solve Coding Question  ✨"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="#6251E8"
+            app:cornerRadius="16dp"
+            app:elevation="3dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+        <!-- Result Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="✨ AI Solution"
+            android:textColor="#25234A"
+            android:textSize="19sp"
+            android:textStyle="bold"/>
+
+        <!-- Result Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="1dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeColor="#E8E6F3"
+            app:strokeWidth="1dp">
+
+            <TextView
+                android:id="@+id/tvCodingResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="100dp"
+                android:padding="18dp"
+                android:gravity="top|start"
+                android:text="Your AI coding solution will appear here..."
+                android:textColor="#45445F"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"
+                android:textIsSelectable="true"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.06"
+            android:text="PROGRAMMING LANGUAGE"
+            android:textColor="#35325D"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
